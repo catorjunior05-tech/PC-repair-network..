@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NAV BAR</title>
+    <style>
+        body{
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+         .navbar{
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               background: rgb(84, 45, 158);
+               padding: 10px 30px;
+               gap: 50px;
+			   margin: auto;
+         }
+         .logo img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 2px solid rgb(110, 19, 19);
+				transform: rotate(5deg);
+				cursor: pointer;
+				transition-duration: 0s;
+         }
+		  .logo img:hover{
+			 transform: scale(1.1)rotate(90deg);
+		  }
+         .menue{
+             list-style: none;
+             display: flex;
+             gap: 20px;
+         }
+         .menue a{
+
+             text-decoration: none;
+             color: white;
+             font-size: 20px;
+         }
+         .menue a:hover{
+            color: rgb(176, 219, 20);
+         }
+           
+		/* thats area hero */
+        .hero{
+			height:100vh;
+			background-image: url(web3.jpg);
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			object-fit: cover;
+			
+
+		}
+		.content{
+			text-align: center;
+			color: #f4f4f4f4;
+			background:rgba(0, 0, 0, 0.5);
+			padding: 20px;
+			border: 8px solid transparent;
+			border-radius: 10px;
+			
+		}
+		.content:hover{
+                   transform: scale(1.1)rotate(20deg);
+		}
+		.hero span{
+			color: #25e613e8;
+	
+		}
+
+    </style>
+</head>
+<body>
+      <nav class="navbar">
+        <div class="logo">
+             <img src="logo.JPG" alt="logo">
+        </div>
+        
+        <div class="menue">
+          <li><a href="#">Home</a></li>
+           <li><a href="#">News</a></li>
+           <li><a href="#">contact</a></li>
+           <li><a href="#">About</a></li>
+        </div>
+    
+      </nav>
+       <!....thats background...>
+	    <section class="hero">
+            <div class="content">
+				<h1>
+					Welcome <span>to my web page</span>
+				</h1>
+				<p>
+					we are learning in <span class="OCONOR">Power Academie</span>
+				</p>
+
+			</div>
+
+		</section> 
+		
+	
+</body>
+</html>
